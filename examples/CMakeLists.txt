@@ -1,6 +1,11 @@
+#####################################
+# Project: DSP-Toolbox library      #
+# Author: Dylan Loers               #
+# Date: 7/12/2026                   #
+#####################################
+
 set(DSP_TOOLBOX_EXAMPLES_SRCS
     ${CMAKE_CURRENT_SOURCE_DIR}/sine_generator.c
-    ${CMAKE_CURRENT_SOURCE_DIR}/sine_sweep.c
 )
 
 function(dsp_toolbox_compile_examples EAXMPLE_NAME EXAMPLE_FILE)

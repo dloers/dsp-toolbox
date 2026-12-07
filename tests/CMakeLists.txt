@@ -1,3 +1,9 @@
+#####################################
+# Project: DSP-Toolbox library      #
+# Author: Dylan Loers               #
+# Date: 7/12/2026                   #
+#####################################
+
 include(FetchContent)
 
 FetchContent_Declare(
@@ -10,7 +16,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(unity)
 
 set(DSP_TOOLBOX_TEST_SRCS
-    ${CMAKE_CURRENT_SOURCE_DIR}/test_sine_generator.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/test_complex_number.c
 )
 
 function(dsp_toolbox_compile_tests TEST_NAME TEST_FILE)

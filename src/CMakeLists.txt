@@ -1,8 +1,14 @@
+#####################################
+# Project: DSP-Toolbox library      #
+# Author: Dylan Loers               #
+# Date: 7/12/2026                   #
+#####################################
+
 add_library(${PROJECT_NAME})
 
 target_sources(${PROJECT_NAME}
     PRIVATE
-        ${CMAKE_CURRENT_SOURCE_DIR}/test.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/ComplexNumber.c
 )
 
 add_library(dsp-toolbox::dsp-toolbox ALIAS ${PROJECT_NAME})
@@ -14,8 +20,6 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
 )
 
 target_include_directories(${PROJECT_NAME}
-    PRIVATE 
-        ${PROJECT_SOURCE_DIR}/src
     PUBLIC 
         ${PROJECT_SOURCE_DIR}/include
 )
