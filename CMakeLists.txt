@@ -24,7 +24,10 @@ option(DSPTLBX_BUILD_TESTS
 
 add_subdirectory(src)
 
-if(DSPTLBX_BUILD_EXAMPLES)
+if(DSPTLBX_BUILD_EXAMPLES OR
+    CMAKE_BUILD_TYPE STREQUAL "Debug" OR
+    CMAKE_BUILD_TYPE STREQUAL "RelWithDebInfo"
+)
     add_subdirectory(examples)
 endif()
 
