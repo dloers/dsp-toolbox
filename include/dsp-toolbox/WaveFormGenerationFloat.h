@@ -10,6 +10,7 @@ extern "C"{
 #endif
 
 dsptlbx_err_e dsptlbx_gen_sine_wave_f(void* pBuffer, const size_t size, const size_t freq, const size_t sampleRate);
+dsptlbx_err_e dsptlbx_gen_sine_wave_w_scaler_f(void* pBuffer, const size_t size, const size_t freq, const size_t sampleRate, const float scaler);
 
 #ifdef __cplusplus
 }
