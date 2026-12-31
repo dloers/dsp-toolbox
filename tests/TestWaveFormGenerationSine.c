@@ -1,7 +1,7 @@
 #include "unity.h"
 
 #include "dsp-toolbox/common.h"
-#include "dsp-toolbox/Generation.h"
+#include "dsp-toolbox/WaveFormGenerationFloat.h"
 
 #include <stdlib.h>
 #include <string.h>

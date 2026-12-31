@@ -1,7 +1,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-#include "dsp-toolbox/Generation.h"
+#include "dsp-toolbox/WaveFormGenerationFloat.h"
 
 static const size_t kBufferSize = 512;
 static const size_t kWaveFreq = 1000;

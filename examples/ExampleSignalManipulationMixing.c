@@ -2,8 +2,8 @@
 #include <stdio.h>
 
 #include "dsp-toolbox/common.h"
-#include "dsp-toolbox/Generation.h"
-#include "dsp-toolbox/Manipulation.h"
+#include "dsp-toolbox/WaveFormGenerationFloat.h"
+#include "dsp-toolbox/SignalManipulationFloat.h"
 
 static const size_t kBufferSize = 512;
 static const size_t kWaveFreq1 = 440;

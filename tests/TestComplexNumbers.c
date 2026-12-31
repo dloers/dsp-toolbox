@@ -1,7 +1,7 @@
 #include "unity.h"
 
 #include "dsp-toolbox/common.h"
-#include "dsp-toolbox/ComplexNumbers.h"
+#include "dsp-toolbox/ComplexNumbersFloat.h"
 
 #include <stdlib.h>
 
