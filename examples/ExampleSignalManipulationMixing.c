@@ -9,12 +9,13 @@ static const size_t kBufferSize = 512;
 static const size_t kWaveFreq1 = 440;
 static const size_t kWaveFreq2 = 880;
 static const size_t kSampleRate = 48000;
+static const float kWaveGenScaler = 0.5f;
 
 int main(void)
 {
     FILE* pOutputFile;
 
-    pOutputFile = fopen("ExampleSignalMixingOutput.csv", "w");
+    pOutputFile = fopen("ExampleSignalManipulationMixingOutput.csv", "w");
 
     if (pOutputFile == NULL)
     {
@@ -27,14 +28,14 @@ int main(void)
     float outputBuffer[kSampleRate];
     dsptlbx_err_e ret;
 
-    ret = dsptlbx_gen_sine_f(buffer1, kBufferSize, kWaveFreq1, kSampleRate);
+    ret = dsptlbx_gen_sine_wave_w_scaler_f(buffer1, kBufferSize, kWaveFreq1, kSampleRate, kWaveGenScaler);
     if (ret != DSPTLBX_ERR_SUCCES)
     {
         printf("ERROR: Failed to generate signal 1");
         return ret;
     }
 
-    ret = dsptlbx_gen_sine_f(buffer2, kBufferSize, kWaveFreq2, kSampleRate);
+    ret = dsptlbx_gen_sine_wave_w_scaler_f(buffer2, kBufferSize, kWaveFreq2, kSampleRate, kWaveGenScaler);
     if (ret != DSPTLBX_ERR_SUCCES)
     {
         printf("ERROR: Failed to generate signal 2");

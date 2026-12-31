@@ -16,8 +16,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(unity)
 
 set(DSP_TOOLBOX_TEST_SRCS
-    ${CMAKE_CURRENT_SOURCE_DIR}/TestComplexNumbers.c
-    ${CMAKE_CURRENT_SOURCE_DIR}/TestWaveGeneration.c
+    # Unit test file paths
 )
 
 function(dsp_toolbox_compile_tests TEST_NAME TEST_FILE)

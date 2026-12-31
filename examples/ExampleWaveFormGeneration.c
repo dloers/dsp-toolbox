@@ -11,7 +11,7 @@ int main(void)
 {
     FILE* pOutputFile;
 
-    pOutputFile = fopen("ExampleSineWaveOutput.csv", "w");
+    pOutputFile = fopen("ExampleWaveFormGenOutput.csv", "w");
 
     if (pOutputFile == NULL)
     {
@@ -22,7 +22,7 @@ int main(void)
     float buffer[kBufferSize];
 
     dsptlbx_err_e ret; 
-    ret = dsptlbx_gen_sine_f(buffer, kBufferSize, kWaveFreq, kSampleRate);
+    ret = dsptlbx_gen_sine_wave_f(buffer, kBufferSize, kWaveFreq, kSampleRate);
 
     if (ret != DSPTLBX_ERR_SUCCES)
     {

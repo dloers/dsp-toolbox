@@ -5,8 +5,8 @@
 # Description: Responsible for compiling the library against the examples
 
 set(DSP_TOOLBOX_EXAMPLES_SRCS
-    ${CMAKE_CURRENT_SOURCE_DIR}/ExampleSineWave.c
-    ${CMAKE_CURRENT_SOURCE_DIR}/ExampleSignalMixing.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/ExampleWaveFormGeneration.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/ExampleSignalManipulationMixing.c
 )
 
 function(dsp_toolbox_compile_examples EAXMPLE_NAME EXAMPLE_FILE)
