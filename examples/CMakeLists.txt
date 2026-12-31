@@ -1,11 +1,12 @@
-#####################################
-# Project: DSP-Toolbox library      #
-# Author: Dylan Loers               #
-# Date: 7/12/2026                   #
-#####################################
+# Project: DSP-Toolbox library
+# Author: Dylan Loers
+# Date: 7/12/2026
+# Updated: 8/12/2028
+# Description: Responsible for compiling the library against the examples
 
 set(DSP_TOOLBOX_EXAMPLES_SRCS
-    ${CMAKE_CURRENT_SOURCE_DIR}/sine_generator.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/ExampleSineWave.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/ExampleSignalMixing.c
 )
 
 function(dsp_toolbox_compile_examples EAXMPLE_NAME EXAMPLE_FILE)

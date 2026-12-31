@@ -1,14 +1,16 @@
-#####################################
-# Project: DSP-Toolbox library      #
-# Author: Dylan Loers               #
-# Date: 7/12/2026                   #
-#####################################
+# Project: DSP-Toolbox library
+# Author: Dylan Loers
+# Date: 7/12/2026
+# Updated: 8/12/2028
+# Description: Responsible for compiling the library
 
 add_library(${PROJECT_NAME})
 
 target_sources(${PROJECT_NAME}
     PRIVATE
-        ${CMAKE_CURRENT_SOURCE_DIR}/ComplexNumber.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/ComplexNumbers.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/Generation.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/Manipulation.c
 )
 
 add_library(dsp-toolbox::dsp-toolbox ALIAS ${PROJECT_NAME})
@@ -22,6 +24,11 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
 target_include_directories(${PROJECT_NAME}
     PUBLIC 
         ${PROJECT_SOURCE_DIR}/include
+)
+
+target_link_libraries(${PROJECT_NAME}
+    PRIVATE
+        m
 )
 
 set_target_properties(${PROJECT_NAME} PROPERTIES 

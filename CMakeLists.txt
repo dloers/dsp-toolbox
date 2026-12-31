@@ -1,31 +1,37 @@
+# Project: DSP-Toolbox library
+# Author: Dylan Loers
+# Date: 7/12/2026
+# Updated: 14/12/2028
+# Description: This is the root CMake file and is responsible for specifying the high-level requirements,
+#               offering and processing the build options and ties all other CMake files together.
+
 cmake_minimum_required(VERSION 3.14)
 
 project(
-    dsp-toolbox 
+    dsptlbx 
     VERSION 0.0.0
-    DESCRIPTION "A generic C Digital Signal Processing library" 
+    DESCRIPTION "A C Digital Signal Processing library" 
     LANGUAGES C
 )
 
-option(BUILD_SHARED_LIBS 
-    "Build dsp-toolbox as a shared library" OFF
-)
-
-option(DSP_TOOLBOX_BUILD_EXAMPLES 
+option(DSPTLBX_BUILD_EXAMPLES 
     "Build the included examples" OFF
 )
 
-option(DSP_TOOLBOX_BUILD_TESTS
+option(DSPTLBX_BUILD_TESTS
     "Build the libraries' unit tests" OFF
 )
 
 add_subdirectory(src)
 
-if(DSP_TOOLBOX_BUILD_EXAMPLES)
+if(DSPTLBX_BUILD_EXAMPLES)
     add_subdirectory(examples)
 endif()
 
-if(DSP_TOOLBOX_BUILD_TESTS)
+if(DSPTLBX_BUILD_TESTS OR
+    CMAKE_BUILD_TYPE STREQUAL "Debug" OR
+    CMAKE_BUILD_TYPE STREQUAL "RelWithDebInfo"
+)
     include(CTest)
     add_subdirectory(tests)
 endif()

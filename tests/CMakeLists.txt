@@ -1,8 +1,8 @@
-#####################################
-# Project: DSP-Toolbox library      #
-# Author: Dylan Loers               #
-# Date: 7/12/2026                   #
-#####################################
+# Project: DSP-Toolbox library
+# Author: Dylan Loers
+# Date: 7/12/2026
+# Updated: 8/12/2028
+# Description: Responsible for compiling the unit tests and managing their dependencies
 
 include(FetchContent)
 
@@ -16,7 +16,8 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(unity)
 
 set(DSP_TOOLBOX_TEST_SRCS
-    ${CMAKE_CURRENT_SOURCE_DIR}/test_complex_number.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/TestComplexNumbers.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/TestWaveGeneration.c
 )
 
 function(dsp_toolbox_compile_tests TEST_NAME TEST_FILE)
@@ -29,6 +30,7 @@ function(dsp_toolbox_compile_tests TEST_NAME TEST_FILE)
         PRIVATE
             dsp-toolbox::dsp-toolbox
             unity::framework
+            m
     )
 
     add_test(
