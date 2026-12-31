@@ -8,9 +8,9 @@ add_library(${PROJECT_NAME})
 
 target_sources(${PROJECT_NAME}
     PRIVATE
-        ${CMAKE_CURRENT_SOURCE_DIR}/ComplexNumbers.c
-        ${CMAKE_CURRENT_SOURCE_DIR}/Generation.c
-        ${CMAKE_CURRENT_SOURCE_DIR}/Manipulation.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/ComplexNumbersFloat.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/WaveFormGenerationFloat.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/SignalManipulationFloat.c
 )
 
 add_library(dsp-toolbox::dsp-toolbox ALIAS ${PROJECT_NAME})

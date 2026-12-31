@@ -1,6 +1,6 @@
 #include <stdlib.h>
 
-#include "dsp-toolbox/ComplexNumbers.h"
+#include "dsp-toolbox/ComplexNumbersFloat.h"
 
 dsptlbx_cmplx_num_f_t dsptlbx_cmplx_num_multiply_f(const dsptlbx_cmplx_num_f_t* z1, const dsptlbx_cmplx_num_f_t* z2)
 {   

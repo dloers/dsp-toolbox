@@ -1,5 +1,5 @@
-#ifndef _DSPTLBX_COMPLEX_NUMBERS_C_
-#define _DSPTLBX_COMPLEX_NUMBERS_C_
+#ifndef _DSPTLBX_COMPLEX_NUMBERS_FLOAT_H_
+#define _DSPTLBX_COMPLEX_NUMBERS_FLOAT_H_
 
 #ifdef __cplusplus
 extern "C"{
@@ -16,4 +16,4 @@ dsptlbx_cmplx_num_f_t dsptlbx_cmplx_num_multiply_f(const dsptlbx_cmplx_num_f_t* 
 }
 #endif
 
-#endif // _DSPTLBX_COMPLEX_NUMBERS_C_
+#endif // _DSPTLBX_COMPLEX_NUMBERS_FLOAT_H_

@@ -1,7 +1,7 @@
 #include <stdlib.h>
 
 #include "dsp-toolbox/common.h"
-#include "dsp-toolbox/Manipulation.h"
+#include "dsp-toolbox/SignalManipulationFloat.h"
 
 dsptlbx_err_e dsptlbx_man_mixing_f(const void* pBuffer1, const void* pBuffer2, void* pOutput, const size_t size)
 {
@@ -20,6 +20,7 @@ dsptlbx_err_e dsptlbx_man_mixing_f(const void* pBuffer1, const void* pBuffer2, v
 
         sum = sampleA + SampleB;
 
+        // Clamps the values down to a valid range
         if (sum > 1.0f)
         {
             sum = 1.0f;
